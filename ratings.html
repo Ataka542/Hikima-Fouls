@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rate & Review Page</title>
+
+	<meta charset="utf-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+	<title>Rate Hikima Fouls</title>
+	<link rel="stylesheet" href="ratings.css">
+	<!--<style>
+		@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+	</style>-->
+
+	<style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+     </style>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icon@1.11.1/font/bootstrap-icon.css">
+<style>
+
+</style>
+</head>
+<body>
+
+<div class="nav">
+    <p class="logo"> <img src="BackgroundEraser_20251128_001549573.png">Hikima fouls</p>
+		<div id="list">
+			<ul>
+				<li> <a href="index.html">Go to Home</a> </li>
+				<li> <select>
+					<option><a href="https://wa.me/08154536126" target="_blank">Whatsapp</a></option>
+					<option><a href="https://wa.me/08154536126" target="_blank">facebook</a></option>
+					<option><a href="mailto:tatstephen15@gmail.com?subject=Hello%20Tat%20&body=I%20found%20your%20portfolio!" target="_blank">email</a></option>
+				</select> </li>
+				<li> <a href="ratings.html">Rate/Reviews</a> </li>
+			</ul>
+		</div>
+		<p id="menu-btn">
+			<button onclick="showMenu()" id="menuBtn"><i class="fas fa-bars"></i></button>
+			<button onclick="hideMenu()" id="closeBtn" style="display:none;"><i class="fas fa-x"></i></button>
+		</p>
+</div>
+
+
+<button class="fixed" id="whatsapp" style="display:none;">
+	<i class="fas fa-phone"></i>
+</button>
+<button class="fixed" id="scrollup">
+	<i class="fas fa-angle-up"></i>
+</button>
+<div id="mobile-menu">
+		<div class="menu-btns">
+            <a href="index.html"><i class="fas fa-house"></i>Go to Home</a><br>
+            <a href="mailto:tatstephen15@gmail.com?subject=Hello%20Tat%20&body=I%20found%20your%20portfolio!" target="_blank"><i class="fas fa-envelope"></i>Email us</a><br>
+			<a href="https://wa.me/08154536126" target="_blank"><i class="fab fa-whatsapp"></i>Whatsapp DM</a><br>
+			<a href="ratings.html"><i class="fas fa-star"></i>Rate and Reviews</a>
+		</div>
+	</div>
+
+<script src="script.js"></script>
+
+<div class="container">
+    <p class="rate-title">Submit your review</p>
+
+    <!-- Review Form -->
+    <form method="POST">
+        <div class="stars">
+            <input type="radio" name="rating" value="1" id="r1" required>
+            <label for="r1">
+                <i class="fas fa-star"></i>
+            </label>
+
+            <input type="radio" name="rating" value="2" id="r2">
+            <label for="r2">
+                <i class="fas fa-star"></i>
+            </label>
+
+
+            <input type="radio" name="rating" value="3" id="r3">
+            <label for="r3">
+                <i class="fas fa-star"></i>
+            </label>
+
+            <input type="radio" name="rating" value="4" id="r4">
+            <label for="r4">
+                <i class="fas fa-star"></i>
+            </label>
+
+            <input type="radio" name="rating" value="5" id="r5">
+            <label for="r5">
+                <i class="fas fa-star"></i>
+            </label>
+        </div>
+
+
+        <label>Your Name</label><br>
+        <input class="name" type="text" name="name" required style="width:100%; padding:10px; margin:8px 0; box-sizing:border-box"><br>
+
+        <br>
+        <label>Write a Review</label><br>
+        <textarea name="review" class="message" required style="width:100%; height:150px; padding:10px;box-sizing:border-box"></textarea>
+
+        <br><br>
+        <button name="submit" style="padding:13px 25px; border-radius:7px; background:#81A718; color:white; border:none;">
+            Submit Review
+        </button>
+    </form>
+
+
+    <hr>
+    <p class="rate-title">Reviews</p>
+
+</div>
+
+</body>
+</html>

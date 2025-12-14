@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+	<title>Poultry</title>
+	<link rel="stylesheet" href="style.css">
+	<!--<style>
+		@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+	</style>-->
+
+	<style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+     </style>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icon@1.11.1/font/bootstrap-icon.css">
+</head>
+<body>
+
+<div class="header">
+	<div class="nav">
+		<p class="logo"> <img src="BackgroundEraser_20251128_001549573.png">Hikima fouls</p>
+		<div id="list">
+			<ul>
+				<li> <a href="index.html">Home</a> </li>
+				<li> <a href="#" onclick="location.href='#about-us'">About</a> </li>
+				<li><a href="https://wa.me/08154536126" target="_blank">Whatsapp</a></li>
+				<li><a href="mailto:tatstephen15@gmail.com?subject=Hello%20HikimaFouls%20&body=I%20found%20your%20website!" target="_blank">email</a></li>
+				<!--<li> <a href="ratings.php">Rate/Reviews</a> </li>-->
+			</ul>
+		</div>
+		<p id="menu-btn">
+			<button onclick="showMenu()" id="menuBtn"><i class="fas fa-bars" style="color:black;" style="color:black;"></i></button>
+			<button onclick="hideMenu()" id="closeBtn" style="display:none;"><i class="fas fa-x" style="color:black;"></i></button>
+		</p>
+	</div>
+
+	<div id="mobile-menu">
+		<div class="menu-btns">
+			<a href="index.html">Home</a><br>
+			<button onclick="location.href='#about-us'">About</button><br>
+			<a href="mailto:tatstephen15@gmail.com?subject=Hello%20HikimaFouls%20&body=I%20found%20your%20website!" target="_blank">Email us</a><br>
+			<a href="https://wa.me/08154536126" target="_blank">Whatsapp DM</a><br>
+			<!--<a href="ratings.php">Rate and Reviews</a>-->
+		</div>
+	</div>
+
+	<div class="hero">
+		<p class="hero-text">Healthy Birds & Fresh Eggs for you Everyday!</p>
+		<p style="text-align:center;font-size:18px;color:white;">We grow different kind of chicken for consumption and business use.</p>
+
+	</div>
+</div>
+
+<div class="about" id="about-us">About Us <div></div></div>
+<div class="intro">
+	<img src="35da3e748928965fc9423167653207ee.jpg">
+	<div>
+		<h2>Welcome to our Poultry</h2>
+		<p>HIKIMA FOULS is a trusted poultry farm dedicated to providing healthy, fresh and high quality poultry products. We focus on raising our birds in a clean and well managed environment to ensure the best meat and eggs for our customers.</p>
+		<p>At HIKIMA FOULS, we combine good farming practices with modern techniques to produce birds that are healthy, well-fed, and safe for consumption. Whether you are a family, a restaurant, or a retailer, you can count on us for reliable supply and excellent service. <br> Your satisfaction and trust are our priority.</p>
+		<br>
+		<button onclick="location.href='#question-box'">Send a message <i class="fas fa-angle-down"></i></button>
+		<br>
+	</div>
+</div>
+<div class="intro">
+	<div>
+		<h2>Our Story</h2>
+		<p>Every farm has a story.<br>Ours began with a dream: to provide families with fresh, safe and healthy poultry they can trust.<br>Starting with just a small batch of chicks, we steadily grew into a farm that now serves homes, retailers and businesses across the community. Our passion for poultry farming drives everything we do from the way we care for our birds to the way we serve customers.</p>
+		<p>We believe that healthy birds produce healthy food, that's why we maintain strict clenliness, proper feeding and constant monitoring to ensure that our broilers and layers grow strong and naturally</p>
+		<br>
+	</div>
+	<img src="96b05a36e0c2510985bc86149488694e.jpg">
+</div>
+
+
+
+<div class="about">Our Sections <div></div></div>
+<div class="sections">
+	<div class="section-box">
+		<button><i class="fas fa-1"></i> </button>
+		<div>
+			<p class="title">Raising Birds</p>
+			<p style="margin:0;font-size:14px;">We raise birds like layers, broilers and turkeys for consumption and business use</p>
+		</div>
+	</div>
+	<div class="section-box">
+		<button><i class="fas fa-2"></i> </button>
+		<div>
+			<p class="title">Poultry Training</p>
+			<p style="margin:0;font-size:14px;">We offer training and coaching to individuals who want to be involved in poultry farming.</p>
+		</div>
+	</div>
+	<div class="section-box">
+		<button><i class="fas fa-3"></i> </button>
+		<div>
+			<p class="title">Farm/Poultry Tools</p>
+			<p style="margin:0;font-size:14px;">We offer farm-poultry tools on sales and loans to persons and businesses.</p>
+		</div>
+	</div>
+	<div class="section-box">
+		<button><i class="fas fa-4"></i> </button>
+		<div>
+			<p class="title">Chicks and Eggs</p>
+			<p style="margin:0;font-size:14px;">We sell birds, grown and young. Also Eggs from our layers can be gotten from us.</p>
+		</div>
+	</div>
+	<div class="section-box">
+		<button><i class="fas fa-5"></i> </button>
+		<div>
+			<p class="title">Treatment</p>
+			<p style="margin:0;font-size:14px;">We have professionals that treat diseases or infections that might have occur in the birds</p>
+		</div>
+	</div>
+</div>
+
+<div>
+	<div class="about">Featured Products<div></div></div>
+	<div class="products">
+		<div class="box" style="margin-left:50px;">
+			<img src="BackgroundEraser_20251128_215403879.png">
+			<p class="product-name">Layers</p>
+			<div>
+				<p style="font-size:14px;color:#555">Price</p>
+				<p style="background:#FFE4CB;color:#C45E00;padding:2px 5px;border-radius:20px;font-size:14px;"><i class="fas fa-naira"></i>25,000</p>
+			</div>
+		</div>
+
+		<div class="box">
+			<img src="BackgroundEraser_20251128_213519262.png">
+			<p class="product-name">Broilers</p>
+			<div>
+				<p style="font-size:14px;color:#555">Price</p>
+				<p style="background:#FFE4CB;color:#C45E00;padding:2px 5px;border-radius:20px;font-size:14px;"><i class="fas fa-naira"></i>25,000</p>
+			</div>
+		</div>
+
+		<div class="box">
+			<img src="BackgroundEraser_20251128_213401680.png">
+			<p class="product-name">Egg (Crate)</p>
+			<div>
+				<p style="font-size:14px;color:#555">Price</p>
+				<p style="background:#FFE4CB;color:#C45E00;padding:2px 5px;border-radius:20px;font-size:14px;"><i class="fas fa-naira"></i>5,000</p>
+			</div>
+		</div>
+
+		<div class="box">
+			<img src="e97802e91704ba9453da1b0af6e15ffd.jpg">
+			<p class="product-name">Feed per bag</p>
+			<div>
+				<p style="font-size:14px;color:#555">Price</p>
+				<p style="background:#FFE4CB;color:#C45E00;padding:2px 5px;border-radius:20px;font-size:14px;"><i class="fas fa-naira"></i>27,000</p>
+			</div>
+		</div>
+
+		<div class="box">
+			<img src="BackgroundEraser_20251128_213430057.png">
+			<p class="product-name">Chicks</p>
+			<div>
+				<p style="font-size:14px;color:#555">Price</p>
+				<p style="background:#FFE4CB;color:#C45E00;padding:2px 5px;border-radius:20px;font-size:14px;"><i class="fas fa-naira"></i>1,000 /1 week</p>
+			</div>
+		</div>
+
+		<div class="box">
+			<img src="6f3a82df72bfe4f20bc27376dedff11e.jpg">
+			<p class="product-name">Training - 8 weeks</p>
+			<div>
+				<p style="font-size:14px;color:#555">Price</p>
+				<p style="background:#FFE4CB;color:#C45E00;padding:2px 5px;border-radius:20px;font-size:14px;"><i class="fas fa-naira"></i>50,000</p>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+
+<div class="question-box" id="question-box">
+	<div class="about" style="color:white">Got any questions?<div style="margin-top:10px;background:#fff"></div></div>
+	<div>
+		<p>Ask your question or enquiry through mail. We will respond to you as soon as we can.</p>
+		<br>
+		<a href="mailto:tatstephen15@gmail.com?subject=Hello%20HikimaFouls%20&body=I%20want%20to%20enquire!" target="_blank">Email us <i style="color:white;margin-left:15px;" class="fas fa-angle-right"></i></a>
+	</div>
+</div>
+<footer>
+	<div>
+		<h4>hikima fouls</h4>
+		<p><i class="fas fa-map-marker-alt"></i>Bukuru Low Cost Jos, Plateau State.</p>
+		<p><i class="fas fa-envelope"></i>hikimafouls@gmail.com</p>
+		<p><i class="fas fa-clock"></i>Monday - Saturday: 8am - 6pm</p>
+	</div>
+
+</footer>
+
+
+<button class="fixed" id="whatsapp" style="display:none;">
+	<i class="fas fa-phone"></i>
+</button>
+<button class="fixed" id="scrollup">
+	<i class="fas fa-angle-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
